@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-cursive: "Great Vibes", cursive;
+  --color-cream: #FDF8F3;
+  --color-sage: #A8C3A0;
+  --color-blush: #F2C4C4;
+  --color-beige: #E8D5C4;
+  --color-terracotta: #D4A574;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: #4A3F35;
+  font-family: var(--font-sans);
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+.cursive {
+  font-family: var(--font-cursive);
+  font-weight: 400;
+}
